@@ -1,0 +1,2 @@
+PT: Alguns projetos e exercícios que eu fiz na Universidade Presbiteriana Mackenzie (Analise e Desenvolvimento de Sistemas/Sistemas de Informação)
+EN: Some stuff that i made/code to learn in Mackenzie Presbyterian University.
